@@ -1,0 +1,3 @@
+[console_scripts]
+publisher = renwu1.publish:main
+subscriber = renwu1.subscribe:main

@@ -1,0 +1,2 @@
+Invoking command in '/home/abctfd/r_ws/build/renwu2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/abctfd/r_ws/src/renwu2 -DCMAKE_INSTALL_PREFIX=/home/abctfd/r_ws/install/renwu2
+Invoked command in '/home/abctfd/r_ws/build/renwu2' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/abctfd/r_ws/src/renwu2 -DCMAKE_INSTALL_PREFIX=/home/abctfd/r_ws/install/renwu2
