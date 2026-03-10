@@ -1,6 +1,6 @@
 import rclpy
 from rclpy.node import Node
-from std_msgs.msg import Int64MultiArray  #导入消息类型
+from renwu1_msgs.msg import Num  #导入自定义消息类型
 import random
 
 class Nump(Node):
@@ -11,7 +11,7 @@ class Nump(Node):
         
         #创建并声明发布者，传入话题类型，话题名字，队列大小(服务质量设置)
 
-        self.pub_num = self.create_publisher(Int64MultiArray, 'calculator', 10)#继承Node创建发布者的功能
+        self.pub_num = self.create_publisher(Num, 'calculator', 10)#继承Node创建发布者的功能
 
         self.timer_period = 3
 
@@ -21,9 +21,11 @@ class Nump(Node):
 
     def timer_callback(self):
 
-        msg = Int64MultiArray()  #对Int64类实例化
+        msg = Num()  #实例化自定义消息
 
-        msg.data = [random.randint(0, 99),random.randint(0, 999)]#随机取数字
+        msg.num1 = random.randint(0,999)#随机取数字
+
+        msg.num2 = random.randint(0,999)
         
         #发布消息
 
@@ -31,7 +33,7 @@ class Nump(Node):
         
         #打印日志
 
-        self.get_logger().info(f'发布了两个数字：{msg.data[0],msg.data[1]}')
+        self.get_logger().info(f'发布了两个数字：{msg.num1},{msg.num2}')
 
 def main(args=None):
 

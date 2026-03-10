@@ -1,0 +1,36 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "renwu1_msgs/msg/Num",
+      "fields": [
+        {
+          "name": "num1",
+          "type": {
+            "type_id": 8,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "num2",
+          "type": {
+            "type_id": 8,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "renwu1_msgs/msg/Num",
+      "hash_string": "RIHS01_e6223c2e2efc32de13fc13900669dbb6598a901327a3438dd89de687149aa99c"
+    }
+  ]
+}

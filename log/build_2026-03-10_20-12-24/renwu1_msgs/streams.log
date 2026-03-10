@@ -1,0 +1,18 @@
+[0.008s] Invoking command in '/home/abctfd/r_ws/build/renwu1_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abctfd/r_ws/install/renwu1:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/abctfd/r_ws/src/renwu1_msgs -DCMAKE_INSTALL_PREFIX=/home/abctfd/r_ws/install/renwu1_msgs
+[0.020s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.198s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.199s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.227s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.249s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.250s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.310s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.532s] [31mCMake Error at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:223 (message):
+[0.532s]   Packages installing interfaces must include
+[0.532s]   '<member_of_group>rosidl_interface_packages</member_of_group>' in their
+[0.532s]   package.xml
+[0.532s] Call Stack (most recent call first):
+[0.532s]   CMakeLists.txt:26 (rosidl_generate_interfaces)
+[0.532s] 
+[0.532s] [0m
+[0.532s] -- Configuring incomplete, errors occurred!
+[0.537s] Invoked command in '/home/abctfd/r_ws/build/renwu1_msgs' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abctfd/r_ws/install/renwu1:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/abctfd/r_ws/src/renwu1_msgs -DCMAKE_INSTALL_PREFIX=/home/abctfd/r_ws/install/renwu1_msgs

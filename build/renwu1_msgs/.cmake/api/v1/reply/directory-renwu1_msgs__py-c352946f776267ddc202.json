@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "renwu1_msgs__py",
+		"source" : "/home/abctfd/r_ws/build/renwu1_msgs/renwu1_msgs__py"
+	}
+}

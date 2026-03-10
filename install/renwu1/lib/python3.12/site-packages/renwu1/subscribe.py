@@ -1,6 +1,6 @@
 import rclpy
 from rclpy.node import Node
-from std_msgs.msg import Int64MultiArray  #导入消息类型
+from renwu1_msgs.msg import Num  #导入自定义消息类型
 import random
 
 class Nums(Node):
@@ -11,13 +11,13 @@ class Nums(Node):
 
         #创建并声明订阅者，传入订阅类型,话题名字，回调函数（接收消息调用的函数）,队列大小（服务质量设置）
 
-        self.sub_num = self.create_subscription(Int64MultiArray,'calculator',self.calculate_callback,10)#继承Node创建订阅者的功能
+        self.sub_num = self.create_subscription(Num,'calculator',self.calculate_callback,10)#继承Node创建订阅者的功能
 
     def calculate_callback(self,msg):
 
-        sum = msg.data[0]+msg.data[1]#接收的相加
+        sum = msg.num1+msg.num2#接收的相加
 
-        self.get_logger().info(f'{sum}')#打印结果
+        self.get_logger().info(f'相加结果为:{sum}')#打印结果
 
 def main(args=None):
 

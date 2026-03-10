@@ -1,0 +1,2 @@
+Invoking command in '/home/abctfd/r_ws/build/renwu1_msgs': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/abctfd/r_ws/src/renwu1_msgs -DCMAKE_INSTALL_PREFIX=/home/abctfd/r_ws/install/renwu1_msgs
+Invoked command in '/home/abctfd/r_ws/build/renwu1_msgs' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/abctfd/r_ws/src/renwu1_msgs -DCMAKE_INSTALL_PREFIX=/home/abctfd/r_ws/install/renwu1_msgs

@@ -1,5 +1,0 @@
-[0.164s] Invoking command in '/home/abctfd/r_ws/build/renwu2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/abctfd/r_ws/build/renwu2 -- -j32 -l32
-[0.182s] [0mCMake Error: The source directory "/home/abctfd/r_ws/src/renwu2" does not exist.
-[0.182s] Specify --help for usage, or press the help button on the CMake GUI.[0m
-[0.183s] gmake: *** [Makefile:308：cmake_check_build_system] 错误 1
-[0.186s] Invoked command in '/home/abctfd/r_ws/build/renwu2' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/abctfd/r_ws/build/renwu2 -- -j32 -l32

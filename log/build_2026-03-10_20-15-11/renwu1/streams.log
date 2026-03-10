@@ -1,0 +1,29 @@
+[0.427s] Invoking command in '/home/abctfd/r_ws/src/renwu1': AMENT_PREFIX_PATH=/home/abctfd/r_ws/install/renwu1_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/abctfd/r_ws/install/renwu1_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/abctfd/r_ws/install/renwu1_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/abctfd/r_ws/build/renwu1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abctfd/r_ws/install/renwu1/lib/python3.12/site-packages:/home/abctfd/r_ws/install/renwu1_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/renwu1 build --build-base /home/abctfd/r_ws/build/renwu1/build install --record /home/abctfd/r_ws/build/renwu1/install.log --single-version-externally-managed install_data
+[0.563s] running egg_info
+[0.572s] writing ../../build/renwu1/renwu1.egg-info/PKG-INFO
+[0.573s] writing dependency_links to ../../build/renwu1/renwu1.egg-info/dependency_links.txt
+[0.573s] writing entry points to ../../build/renwu1/renwu1.egg-info/entry_points.txt
+[0.573s] writing requirements to ../../build/renwu1/renwu1.egg-info/requires.txt
+[0.573s] writing top-level names to ../../build/renwu1/renwu1.egg-info/top_level.txt
+[0.591s] reading manifest file '../../build/renwu1/renwu1.egg-info/SOURCES.txt'
+[0.592s] writing manifest file '../../build/renwu1/renwu1.egg-info/SOURCES.txt'
+[0.592s] running build
+[0.592s] running build_py
+[0.592s] copying renwu1/publish.py -> /home/abctfd/r_ws/build/renwu1/build/lib/renwu1
+[0.592s] copying renwu1/subscribe.py -> /home/abctfd/r_ws/build/renwu1/build/lib/renwu1
+[0.592s] running install
+[0.596s] running install_lib
+[0.605s] copying /home/abctfd/r_ws/build/renwu1/build/lib/renwu1/publish.py -> /home/abctfd/r_ws/install/renwu1/lib/python3.12/site-packages/renwu1
+[0.605s] copying /home/abctfd/r_ws/build/renwu1/build/lib/renwu1/subscribe.py -> /home/abctfd/r_ws/install/renwu1/lib/python3.12/site-packages/renwu1
+[0.606s] byte-compiling /home/abctfd/r_ws/install/renwu1/lib/python3.12/site-packages/renwu1/publish.py to publish.cpython-312.pyc
+[0.606s] byte-compiling /home/abctfd/r_ws/install/renwu1/lib/python3.12/site-packages/renwu1/subscribe.py to subscribe.cpython-312.pyc
+[0.606s] running install_data
+[0.606s] copying package.xml -> /home/abctfd/r_ws/install/renwu1/share/renwu1
+[0.606s] running install_egg_info
+[0.617s] removing '/home/abctfd/r_ws/install/renwu1/lib/python3.12/site-packages/renwu1-0.0.0-py3.12.egg-info' (and everything under it)
+[0.617s] Copying ../../build/renwu1/renwu1.egg-info to /home/abctfd/r_ws/install/renwu1/lib/python3.12/site-packages/renwu1-0.0.0-py3.12.egg-info
+[0.617s] running install_scripts
+[0.689s] Installing publisher script to /home/abctfd/r_ws/install/renwu1/lib/renwu1
+[0.689s] Installing subscriber script to /home/abctfd/r_ws/install/renwu1/lib/renwu1
+[0.689s] writing list of installed files to '/home/abctfd/r_ws/build/renwu1/install.log'
+[0.705s] Invoked command in '/home/abctfd/r_ws/src/renwu1' returned '0': AMENT_PREFIX_PATH=/home/abctfd/r_ws/install/renwu1_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/abctfd/r_ws/install/renwu1_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/abctfd/r_ws/install/renwu1_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/abctfd/r_ws/build/renwu1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abctfd/r_ws/install/renwu1/lib/python3.12/site-packages:/home/abctfd/r_ws/install/renwu1_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/renwu1 build --build-base /home/abctfd/r_ws/build/renwu1/build install --record /home/abctfd/r_ws/build/renwu1/install.log --single-version-externally-managed install_data
